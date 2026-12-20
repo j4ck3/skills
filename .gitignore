@@ -1,0 +1,5 @@
+# Pre-git manual backups; history lives in git now.
+*.before-*
+*.bak
+*.bak-*
+.DS_Store
